@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+lending_club_env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Database credentials
+.env
+
+# Log files
+logs/*.log
+
+# Dataset files
+data/raw/*.csv
+data/processed/*.csv
+
+# Temporary files
+*.tmp
+
+# IDE settings
+.vscode/
+.idea/
