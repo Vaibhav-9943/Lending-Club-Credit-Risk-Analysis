@@ -26,3 +26,34 @@ data/processed/*.csv
 # IDE settings
 .vscode/
 .idea/
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# Backup files
+*backup*.pbix
+*Backup*.pbix
+*backup*.ipynb
+*Backup*.ipynb
+* - Copy.pbix
+# Python source code backups
+*_backup.py
+# ==========================================
+# Public Repository Privacy Protection
+# ==========================================
+
+# Power BI files containing underlying loan data
+*.pbix
+
+# Dashboard PDF containing loan-level details
+reports/Lending_Club_Credit_Risk_Analysis_Dashboard.pdf
+
+# Notebooks containing detailed financial outputs
+*.ipynb
+
+# Sensitive loan-level dashboard screenshot
+dashboard/screenshots/05_loan_details.jpg
+
+# ==========================================
+# End of Privacy Protection Rules
+# ==========================================
