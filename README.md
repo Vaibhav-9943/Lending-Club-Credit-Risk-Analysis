@@ -10,6 +10,21 @@ The complete local implementation includes Python ETL pipelines, MySQL business 
 
 Source code, datasets, and dashboard files are currently retained locally pending licensing and data publication review.
 
+## Live Interactive Dashboard
+
+[Launch Interactive Dashboard](https://vaibhav-9943.github.io/lending-club-live-demo/)
+
+The public web demo includes:
+
+- Executive Portfolio Overview
+- Credit Risk Intelligence
+- Borrower Financial Analysis
+- Repayment & Recovery Analysis
+- Loan Details & Risk Explorer
+- Interactive filters and dynamic KPIs
+
+**Data Disclaimer:** This interactive HTML demo uses 1,000 synthetic loan records. The original dataset and Power BI files remain private.
+
 ## 1. Project Overview
 
 The Lending Club Credit Risk & Borrower Analysis project is an end-to-end data analytics and business intelligence solution designed to evaluate loan portfolio performance, borrower financial behaviour, credit risk exposure, and repayment performance.
